@@ -7,13 +7,13 @@
 # Home page
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661978105/Hikinglp/home_gmr9lq.png)
 
-# Feed
+# Location Feed
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877297/Hikinglp/4_lmymqr.png)
 
-# Details
+# Location Details
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877296/Hikinglp/5_svmoox.png)
 
-# Post
+# Post and comments
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877294/Hikinglp/6_xigkex.png)
 
 # 404
