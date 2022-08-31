@@ -5,7 +5,7 @@
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877294/Hikinglp/3_oex00v.png)
 
 # Home page
-![image](https://res.cloudinary.com/hansenguo/image/upload/v1661881060/Hikinglp/8_uhcjzf.png)
+![image](https://res.cloudinary.com/hansenguo/image/upload/v1661978105/Hikinglp/home_gmr9lq.png)
 
 # Feed
 ![image](https://res.cloudinary.com/hansenguo/image/upload/v1661877297/Hikinglp/4_lmymqr.png)
