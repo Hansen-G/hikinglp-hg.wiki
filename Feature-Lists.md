@@ -9,9 +9,16 @@
 # Demo user login
 - Guest users are able to log in as a demo user to test site functionality
 
+# Locations - full CRUD
+- R: All users can see all locations
+- C: Registered and logged in users can create locations
+- E: Registered logged in users can edit their locations
+- D: Registered logged in users can delete their locations
+- R: Guest users cannot edit, create or delete locations
+
 # Posts - full CRUD
 - R: All users can see other users Posts
-- C: Registered and logged in users can create Posts
+- C: Registered and logged in users can create Posts for a location or not
 - E: Registered logged in users can edit their Posts
 - D: Registered logged in users can delete their Posts
 - R: Guest users cannot edit, create or delete Posts
