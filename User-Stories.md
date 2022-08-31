@@ -19,7 +19,7 @@ as an authorized user
 - Read: Hikinglp has a clear and straightforward way to see all locations, but does not allow a guest user to create, update and delete locations.
 
 # Hikinglp Posts - Full CRUD
-## As a authorized user
+## As an authorized user
 - Read: Hikinglp has a clear and straightforward way to see other users' Posts
 - Create: Hikinglp has a clear and concise way to create new Position Posts, with simple error handling to show which inputs the user needs to edit for a successful post.
 - Update: Hikinglp has a clean and simple way to edit a user's Posts, and has simple error handling to show what input the user needs to edit to successfully edit this user's Posts.
@@ -28,7 +28,7 @@ as an authorized user
 - Read: Hikinglp has a clear and straightforward way to see all posts, but does not allow a guest user to create, update and delete posts.
 
 # Hikinglp Comments - Full CRUD
-## As a authorized user
+## As an authorized user
 - Read: Hikinglp has a clear and straightforward way to see other users' comments on Posts.
 - Create: Hikinglp has a clean and simple way to create comments for Posts, with simple error handling to show what input the user needs to successfully post a comment.
 - Update: Hikinglp has a clean and simple way to edit my comments on Posts, with simple error handling to show what input the user needs to edit to successfully edit this user's comment.
