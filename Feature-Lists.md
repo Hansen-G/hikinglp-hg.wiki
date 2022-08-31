@@ -37,15 +37,18 @@
 - D: Registered logged-in users can delete their albums
 - R: Guest users cannot edit, create or delete albums
 
-# Following - Partial CRD
-R: Registered and logged-in users can see the users to whom I follow and find people to or follow if I don't have any people to follow
-C: Registered and logged-in users can follow other users to see their Posts in my feed
-D: Registered and logged-in users can unfollow users to not see their Posts in my feed
+
 
 # Other functions
+
 ## Search
 - Search for a location/position by their name and address
 - Filter the result with distance range and rating on the search results page
+
+## Following - Partial CRD
+R: Registered and logged-in users can see the users to whom I follow and find people to or follow if I don't have any people to follow
+C: Registered and logged-in users can follow other users to see their Posts in my feed
+D: Registered and logged-in users can unfollow users to not see their Posts in my feed
 
 ## API for Maps
 - The map displays all of the locations that fit the search parameters while browsing the search results page.
