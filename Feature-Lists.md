@@ -32,7 +32,7 @@
 
 # Albums - full CRUD
 - R: All users can see other users' public albums
-- C: Registered and logged-in users can create albums
+- C: Registered and logged-in users can create albums for locations or themself
 - E: Registered and logged-in users can edit their albums
 - D: Registered logged-in users can delete their albums
 - R: Guest users cannot edit, create or delete albums
